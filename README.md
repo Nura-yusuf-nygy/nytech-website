@@ -1,3 +1,33 @@
+NYTECH AI & Software Solutions — Website
+
+Getting Started
+
+1) Install dependencies (already installed if you used the scaffold):
+
+```bash
+npm install
+```
+
+2) Run the dev server:
+
+```bash
+npm run dev
+```
+
+Then open `http://localhost:3000`.
+
+Notes
+
+- The project was created with Next.js App Router, TypeScript, Tailwind CSS.
+- One‑page layout with sections: Hero, Services, USP, Social Plan, Contact.
+- Contact email link: update in `app/page.tsx` (search for `contact@nytech.example`).
+- Brand colors are in `app/globals.css` under CSS variables (`--brand-*`).
+
+Deploying
+
+- Vercel (recommended): import the repo, set framework to Next.js, deploy.
+- Or build locally: `npm run build` then `npm start`.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
