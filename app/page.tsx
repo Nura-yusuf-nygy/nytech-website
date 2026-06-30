@@ -1,43 +1,135 @@
+"use client";
+
+import Image from 'next/image';
+import { useState } from 'react';
 import ContactForm from './ContactForm';
 import LiveChat from './LiveChat';
 
 export default function Home() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   return (
     <div className="min-h-screen">
       <LiveChat />
       
       {/* Navigation */}
       <nav className="sticky top-0 z-50 border-b border-slate-700/50 backdrop-blur-sm bg-slate-900/80">
-        <div className="container flex items-center justify-between py-4">
-          <div className="flex items-center gap-2">
-            <div className="h-8 w-8 rounded bg-cyan-500"></div>
-            <span className="font-bold text-lg text-slate-50">NYTECH AI & SOFTWARE SOLUTIONS</span>
+        <div className="container flex flex-wrap items-center justify-between py-4 gap-4">
+          <div className="flex items-center gap-3">
+            <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-950">
+              <Image
+                src="/NYTECH_LOGO.jpg"
+                alt="NYTECH logo"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div>
+              <div className="font-bold text-lg text-slate-50">NYTECH AI & Software Solutions</div>
+              <div className="text-xs uppercase tracking-[0.3em] text-cyan-300/80">Founded 2025</div>
+            </div>
           </div>
+
+          <button
+            type="button"
+            className="md:hidden fixed bottom-4 right-4 z-50 inline-flex items-center gap-2 rounded-full border border-slate-700/80 bg-slate-950/95 px-4 py-3 text-sm font-semibold text-slate-100 shadow-xl shadow-slate-950/40 hover:border-cyan-500 hover:text-cyan-300 transition"
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-menu"
+            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            onClick={() => setMobileMenuOpen((open) => !open)}
+          >
+            {mobileMenuOpen ? (
+              <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M18.3 5.71a1 1 0 0 0-1.41 0L12 10.59 7.11 5.7A1 1 0 0 0 5.7 7.11L10.59 12l-4.9 4.89a1 1 0 1 0 1.41 1.42L12 13.41l4.89 4.9a1 1 0 0 0 1.42-1.42L13.41 12l4.9-4.89a1 1 0 0 0 0-1.4Z"
+                />
+              </svg>
+            ) : (
+              <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M4 6h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2Zm16 6H4a1 1 0 0 0 0 2h16a1 1 0 0 0 0-2Zm0 8H4a1 1 0 0 0 0 2h16a1 1 0 0 0 0-2Z"
+                />
+              </svg>
+            )}
+            <span>{mobileMenuOpen ? 'Close' : 'Menu'}</span>
+          </button>
+
           <div className="hidden md:flex items-center gap-8 text-sm">
             <a href="#services" className="text-slate-300 hover:text-cyan-400 transition">Services</a>
             <a href="#portfolio" className="text-slate-300 hover:text-cyan-400 transition">Portfolio</a>
             <a href="#tech" className="text-slate-300 hover:text-cyan-400 transition">Technologies</a>
+            <a href="/academy" className="text-slate-300 hover:text-cyan-400 transition">Academy</a>
+            <a href="/solacold-connect" className="text-slate-300 hover:text-cyan-400 transition">SolaCold Connect</a>
             <a href="#contact" className="btn-primary">Contact</a>
           </div>
         </div>
+
+        {mobileMenuOpen ? (
+          <div id="mobile-menu" className="md:hidden border-t border-slate-700/60 bg-slate-950/95 px-4 py-4 animate-fade-in-up">
+            <div className="flex flex-col gap-3 text-sm">
+              <a href="#services" onClick={() => setMobileMenuOpen(false)} className="text-slate-300 hover:text-cyan-400 transition">Services</a>
+              <a href="#portfolio" onClick={() => setMobileMenuOpen(false)} className="text-slate-300 hover:text-cyan-400 transition">Portfolio</a>
+              <a href="#tech" onClick={() => setMobileMenuOpen(false)} className="text-slate-300 hover:text-cyan-400 transition">Technologies</a>
+              <a href="/academy" onClick={() => setMobileMenuOpen(false)} className="text-slate-300 hover:text-cyan-400 transition">Academy</a>
+              <a href="/solacold-connect" onClick={() => setMobileMenuOpen(false)} className="text-slate-300 hover:text-cyan-400 transition">SolaCold Connect</a>
+              <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="btn-primary w-fit">Contact</a>
+            </div>
+          </div>
+        ) : null}
       </nav>
 
       {/* Hero Section */}
       <section className="section">
-        <div className="container">
-          <div className="max-w-4xl">
-            <div className="mb-6">
-              <span className="badge">✨ Automation • AI • Website Dev • Data Analytic</span>
+        <div className="container grid gap-12 lg:grid-cols-[1.3fr_1fr] items-center">
+          <div className="max-w-xl">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-4 py-2 text-sm font-semibold text-cyan-100 shadow-sm shadow-cyan-500/10">
+              <span>Established 2025</span>
+              <span className="h-1 w-1 rounded-full bg-cyan-300"></span>
+              
             </div>
             <h1 className="hero-headline mb-6">
-              We build intelligent, data‑driven software
+              We build intelligent, data‑driven software.
             </h1>
             <p className="subhead mb-8 max-w-2xl">
-              AI and automation solutions, web and mobile apps with analytics, and end‑to‑end platform engineering. From concept to cloud.
+              NYTECH delivers enterprise-grade applications, intelligent automation, and data platforms with polished execution and strategic impact AI and automation solutions, web and mobile apps with analytics, and end‑to‑end platform engineering. From concept to cloud..
             </p>
-            <div className="flex gap-4 flex-wrap">
+            <div className="flex flex-wrap gap-4">
               <a href="#contact" className="btn-primary">Start a project</a>
               <a href="#services" className="btn-secondary">Explore services</a>
+            </div>
+          </div>
+
+          <div className="grid gap-4">
+            <div className="relative overflow-hidden rounded-[2rem] border border-slate-700/80 bg-slate-950/80 shadow-2xl shadow-cyan-500/15">
+              <Image
+                src="/AI_HUM.jpg"
+                alt="AI human collaboration"
+                width={720}
+                height={540}
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="relative overflow-hidden rounded-[2rem] border border-slate-700/80 bg-slate-950/80">
+                <Image
+                  src="/ARTIFICIAL_INTELLIGENCE.jpg"
+                  alt="Artificial intelligence illustration"
+                  width={480}
+                  height={360}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="relative overflow-hidden rounded-[2rem] border border-slate-700/80 bg-slate-950/80">
+                <Image
+                  src="/PROGRAMMING.jpg"
+                  alt="Programming and software development"
+                  width={480}
+                  height={360}
+                  className="h-full w-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -67,6 +159,32 @@ export default function Home() {
               <h3 className="text-xl font-bold text-slate-100 mb-3">End‑to‑End Platform Engineering</h3>
               <p className="text-slate-300 text-sm">
                 From concept to cloud, we design, build, and monitor reliable, scalable, cost‑effective platforms.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership */}
+      <section className="section">
+        <div className="container max-w-5xl">
+          <div className="grid gap-8 lg:grid-cols-[260px_1fr] items-center">
+            <div className="relative h-72 w-full overflow-hidden rounded-[2rem] border border-slate-700/80 bg-slate-950/80 shadow-2xl shadow-cyan-500/10">
+              <Image
+                src="/NYTECH FOUNDER & CEO.jpg"
+                alt="Portrait of the founder and CEO"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="space-y-6">
+              <span className="badge">Founder & CEO</span>
+              <h2 className="headline mb-4">Engr. Nura Yusuf</h2>
+              <p className="text-cyan-200 font-semibold">
+                Mission: Build dependable AI and software systems that help organizations scale, automate, and operate with confidence.
+              </p>
+              <p className="text-slate-300 leading-8">
+                Founded NYTECH in 2025 to deliver sophisticated software and AI solutions with a polished, enterprise-ready approach. Under this leadership, the company focuses on measurable outcomes, strong design, and reliable technical execution.
               </p>
             </div>
           </div>
@@ -237,15 +355,15 @@ export default function Home() {
             <div className="card overflow-hidden">
               <div className="aspect-video relative bg-gradient-to-br from-cyan-900 to-cyan-700 flex items-center justify-center">
                 <img 
-                  src="/file.svg" 
-                  alt="Coding Demo" 
+                  src="/PROGRAMMING.jpg" 
+                  alt="Coding and software development"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-bold text-slate-100 mb-2">Development Workflow</h3>
                 <p className="text-slate-300 text-sm">
-                  Modern development practices and clean code architecture
+                  Modern development practices and clean code architecture.
                 </p>
               </div>
             </div>
@@ -412,6 +530,9 @@ export default function Home() {
             <a href="#contact" className="bg-white text-cyan-600 px-8 py-3 rounded-lg font-semibold hover:bg-cyan-50 transition-colors">
               Get Started Today
             </a>
+            <a href="https://wa.me/2349019449250" target="_blank" rel="noreferrer" className="bg-white/10 border border-white px-8 py-3 rounded-lg font-semibold text-white hover:bg-white/15 transition-colors">
+              Message Us on WhatsApp
+            </a>
             <a href="#services" className="border-2 border-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors">
               View Our Services
             </a>
@@ -465,12 +586,19 @@ export default function Home() {
                 <div>
                   <p className="text-sm text-slate-400 mb-1">Email</p>
                   <a href="mailto:nytechaisoftware@gmail.com" className="text-cyan-400 hover:text-cyan-300">
-                    nytechaisoftware@gmail.com
+                    info@nytechai.com.ng
                   </a>
                 </div>
                 <div>
                   <p className="text-sm text-slate-400 mb-1">Phone</p>
-                  <p className="text-slate-100">+234 901 944 9250</p>
+                  <a
+                    href="https://wa.me/2349019449250"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-cyan-400 hover:text-cyan-300"
+                  >
+                    +234 901 944 9250 (WhatsApp)
+                  </a>
                 </div>
                 <div>
                   <p className="text-sm text-slate-400 mb-3">Social</p>
@@ -487,8 +615,11 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-slate-700/50 py-8">
-        <div className="container text-center text-slate-400 text-sm">
+        <div className="container flex flex-col gap-4 items-center justify-between text-slate-400 text-sm md:flex-row">
           <p>© {new Date().getFullYear()} NYTECH AI & Software Solutions</p>
+          <a href="https://wa.me/2349019449250" target="_blank" rel="noreferrer" className="text-cyan-300 hover:text-cyan-100 font-semibold">
+            Chat on WhatsApp
+          </a>
         </div>
       </footer>
     </div>

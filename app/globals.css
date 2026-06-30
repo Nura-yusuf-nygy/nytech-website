@@ -283,6 +283,43 @@ details summary:hover {
   color: var(--cyan-300);
 }
 
+.form-field {
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border-color);
+  background: rgba(15, 23, 42, 0.95);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field:focus {
+  border-color: var(--cyan-300);
+  box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.12);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.chip:hover,
+.chip-active {
+  background: rgba(6, 182, 212, 0.12);
+  border-color: var(--cyan-400);
+  color: var(--text-primary);
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .container {

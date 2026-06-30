@@ -4,17 +4,37 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "NYTECH AI & Software Solutions | AI Automation, ERP & POS Development",
   description:
-    "Expert AI automation, ERP systems, and custom software development. Medical ERP, Retail POS, data analytics, and platform engineering. 24/7 support available.",
+    "NYTECH AI & Software Solutions delivers enterprise-grade AI automation, ERP, POS, and analytics platforms. Founded in 2025 and led by Nura Yusuf, we build polished systems for modern businesses.",
   keywords: "AI automation, ERP development, POS systems, custom software, data analytics, LLM applications, RAG, medical ERP, retail POS, cloud platforms, AI consulting",
-  metadataBase: new URL("https://nytech.local"),
-  authors: [{ name: "NYTECH AI & Software Solutions" }],
+  metadataBase: new URL("https://nytech.ai"),
+  authors: [{ name: "Nura Yusuf, NYTECH CEO" }],
+  icons: {
+    icon: "/NYTECH_LOGO.jpg",
+    shortcut: "/NYTECH_LOGO.jpg",
+    apple: "/NYTECH_LOGO.jpg",
+  },
   openGraph: {
     title: "NYTECH AI & Software Solutions | Transform Your Business with AI",
     description:
       "Automation, AI, and data-driven applications. We turn your data into competitive advantage with intelligent software solutions.",
-    url: "https://nytech.local",
+    url: "https://nytech.ai",
     siteName: "NYTECH AI & Software Solutions",
     type: "website",
+    images: [
+      {
+        url: "/NYTECH_LOGO.jpg",
+        width: 1200,
+        height: 630,
+        alt: "NYTECH AI & Software Solutions logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "NYTECH AI & Software Solutions | Transform Your Business with AI",
+    description:
+      "Automation, AI, and data-driven applications. We turn your data into competitive advantage with intelligent software solutions.",
+    images: ["/NYTECH_LOGO.jpg"],
   },
   robots: { index: true, follow: true },
 };
