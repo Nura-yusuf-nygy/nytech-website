@@ -57,24 +57,6 @@ export const instructors: Instructor[] = [
     avatar: '/NYTECH_LOGO.jpg',
     coursesTaught: ['ai-foundations', 'prompt-engineering', 'data-analysis'],
   },
-  {
-    id: 'kemi-ogun',
-    name: 'Kemi Ogun',
-    title: 'Senior Software Instructor',
-    bio: 'Builds elegant full-stack applications and teaches practical engineering skills.',
-    qualifications: ['BSc Software Engineering', 'Certified Scrum Master', 'React Expert'],
-    avatar: '/PROGRAMMING.jpg',
-    coursesTaught: ['software-engineering', 'web-development', 'mobile-development'],
-  },
-  {
-    id: 'adebayo-omo',
-    name: 'Adebayo Omo',
-    title: 'Data & Analytics Instructor',
-    bio: 'Helps students turn data into insights, dashboards and business value.',
-    qualifications: ['Data Science Professional', 'Power BI Trainer', 'SQL Expert'],
-    avatar: '/AI_HUM.jpg',
-    coursesTaught: ['data-analysis', 'cloud-computing', 'cybersecurity'],
-  },
 ];
 
 export const courses: Course[] = [
