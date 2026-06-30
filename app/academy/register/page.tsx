@@ -63,7 +63,7 @@ export default function RegisterPage() {
           </div>
           <div className="rounded-3xl bg-slate-900/80 p-5 text-slate-300">
             <h3 className="font-semibold text-slate-100 mb-3">Need help?</h3>
-            <p className="text-sm">Email academy@nytech.ai or visit the support page for enrollment assistance.</p>
+            <p className="text-sm">Email info@nytechai.com.ng or visit the support page for enrollment assistance.</p>
           </div>
         </aside>
       </div>

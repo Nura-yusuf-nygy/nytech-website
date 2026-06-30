@@ -53,7 +53,7 @@ export const instructors: Instructor[] = [
     name: 'Engr. Nura Yusuf',
     title: 'Founder & Lead AI Instructor',
     bio: 'A technology leader with a passion for AI-driven transformation and career-ready education.',
-    qualifications: ['MSc Computer Science', 'AI Systems Architect', 'Certified Data Professional'],
+    qualifications: ['Automation and Artificial Intelligence Engineer', 'System Engineering'],
     avatar: '/NYTECH_LOGO.jpg',
     coursesTaught: ['ai-foundations', 'prompt-engineering', 'data-analysis'],
   },

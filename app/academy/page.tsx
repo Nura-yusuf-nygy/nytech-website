@@ -77,7 +77,7 @@ export default function AcademyHome() {
           <div className="space-y-6">
             <div className="rounded-3xl border border-slate-700/80 bg-slate-950/90 p-5">
               <p className="text-slate-300 text-sm mb-3">“Nytech AI Academy helped me move into a new role with confidence. The practical projects made the difference.”</p>
-              <p className="font-semibold text-slate-100">Amaka Okafor, Data Analyst</p>
+              <p className="font-semibold text-slate-100">Mustapha Ali, Data Analyst</p>
             </div>
             <div className="rounded-3xl border border-slate-700/80 bg-slate-950/90 p-5">
               <p className="text-slate-300 text-sm mb-3">“The courses are premium, well structured and aligned with industry expectations.”</p>
@@ -145,7 +145,7 @@ export default function AcademyHome() {
           <div className="space-y-4">
             <div className="rounded-3xl bg-slate-900/80 p-5 text-sm text-slate-300">
               <p className="font-semibold text-slate-100">Email</p>
-              <p>academy@nytech.ai</p>
+              <p>info@nytechai.com.ng</p>
             </div>
             <div className="rounded-3xl bg-slate-900/80 p-5 text-sm text-slate-300">
               <p className="font-semibold text-slate-100">Phone</p>
