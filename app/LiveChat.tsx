@@ -26,7 +26,7 @@ export default function LiveChat() {
           <div className="bg-[var(--brand-600)] text-white p-4 rounded-t-xl flex items-center justify-between">
             <div className="flex items-center gap-2">
               <div className="h-2 w-2 bg-green-400 rounded-full animate-pulse"></div>
-              <h3 className="font-semibold">NYTECH Support</h3>
+              <h3 className="font-semibold">NYTECH AI Support</h3>
             </div>
             <button
               onClick={() => setIsOpen(false)}
@@ -46,10 +46,10 @@ export default function LiveChat() {
                 N
               </div>
               <div className="bg-gray-100 rounded-lg p-3 text-sm">
-                <p>Hi there! 👋 Welcome to NYTECH. How can we help you today?</p>
+                <p>Hi there! 👋 Welcome to NYTECH AI. How can we help you today?</p>
               </div>
             </div>
-            
+
             <div className="space-y-2">
               <p className="text-xs text-[var(--muted)] font-semibold mb-2">Quick Links:</p>
               <button

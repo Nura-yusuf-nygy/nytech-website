@@ -19,9 +19,9 @@ export default function Home() {
         <div className="container">
           <div className="grid gap-12 lg:grid-cols-2 items-center">
             <div className="max-w-2xl">
-              <h1 className="hero-headline mb-2">
+              <h3 className=" ">
                 NYTECH AI and Software Solutions
-              </h1>
+              </h3>
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-4 py-2 text-sm font-semibold text-cyan-100">
                 <span>Transforming Businesses with Intelligent Solutions</span>
                 <span className="h-1 w-1 rounded-full bg-cyan-300"></span>
@@ -30,7 +30,7 @@ export default function Home() {
                 Transform Your Business with AI & Intelligent Automation
               </h1>
               <p className="subhead mb-8 max-w-2xl">
-                NYTECH builds cutting-edge AI-powered software, intelligent agents, and automation systems that help businesses operate smarter, faster, and more efficiently.
+                NYTECH AI builds cutting-edge AI-powered software, intelligent agents, and automation systems that help businesses operate smarter, faster, and more efficiently.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href="#contact" className="btn-primary">Start a Project</a>
@@ -76,7 +76,7 @@ export default function Home() {
           <div className="grid gap-8 lg:grid-cols-[260px_1fr] items-center">
             <div className="relative h-72 w-full overflow-hidden rounded-[2rem] border border-slate-700/80 bg-slate-950/80">
               <Image
-                src="/NYTECH AI FOUNDER & CEO.jpg"
+                src="/NYTECH FOUNDER & CEO.jpg"
                 alt="Engr. Nura Yusuf, NYTECH AI Founder & CEO"
                 fill
                 className="object-cover"

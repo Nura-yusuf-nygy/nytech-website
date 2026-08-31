@@ -31,7 +31,7 @@ export default function AcademyLayout({ children }: { children: React.ReactNode 
               Student Login
             </a>
             <a href="/" className="text-cyan-300 hover:text-cyan-100 transition">
-              NYTECH Home
+              NYTECH AI Home
             </a>
           </div>
         </div>
